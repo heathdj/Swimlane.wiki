@@ -2,7 +2,7 @@ The following are the list of contributors to SwimLane and what their responsibi
 
 # System Level contributors
 ## Chief Engineer / Chief Designer
-David Heath - @heathdj. 
+David Heath - [@heathdj](https://github.com/heathdj) 
 
 ## Chief Architect
 TBD
